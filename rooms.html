@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rooms | CampusNest Student Residence</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<nav class="navbar navbar-expand-lg navbar-modern">
+  <div class="container">
+    <a class="navbar-brand" href="index.html">CampusNest</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+        <li class="nav-item"><a class="nav-link active" href="rooms.html">Rooms</a></li>
+        <li class="nav-item"><a class="nav-link" href="apply.html">Apply</a></li>
+        <li class="nav-item"><a class="nav-link" href="rules.html">House Rules</a></li>
+        <li class="nav-item"><a class="nav-link nav-link-cta" href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<section class="page-hero">
+  <div class="container">
+    <h1 class="page-hero-title">Rooms & pricing</h1>
+    <p class="page-hero-subtitle">23 Durban Road, Mowbray, Cape Town. All prices in Rands (R).</p>
+  </div>
+</section>
+
+<section class="rooms-section py-5 py-lg-6">
+  <div class="container">
+    <div class="deposit-rent-policy mb-5">
+      <h3 class="deposit-rent-policy-title">Deposit & rent</h3>
+      <p class="deposit-rent-policy-text mb-0">Deposit equals one month’s rent. Rent must be paid in full every month—no shortfall. In one case only, the deposit may be paid in 2 monthly instalments (by prior agreement); rent remains due in full each month.</p>
+    </div>
+
+    <div class="cn-assistant mb-5" data-cn-assistant>
+      <h2 class="cn-assistant-title">Smart pricing calculator</h2>
+      <p class="cn-assistant-subtitle">Calculate move‑in amount and monthly totals, and get quick answers.</p>
+
+      <div class="cn-assistant-grid">
+        <div class="cn-assistant-controls">
+          <div>
+            <label class="form-label" for="cnAccRooms">Accommodation</label>
+            <select class="form-control form-control-modern" id="cnAccRooms" data-cn-acc>
+              <option value="flat">Flat (Ladies) — R5 000</option>
+              <option value="mainHouse">Main House (Gentlemen) — R5 500</option>
+            </select>
+          </div>
+
+          <div class="row g-3">
+            <div class="col-md-6">
+              <label class="form-label" for="cnMonthsRooms">How many months?</label>
+              <input class="form-control form-control-modern" id="cnMonthsRooms" data-cn-months type="number" min="1" max="24" value="10">
+            </div>
+            <div class="col-md-6">
+              <label class="form-label" for="cnDepositPlanRooms">Deposit plan</label>
+              <select class="form-control form-control-modern" id="cnDepositPlanRooms" data-cn-deposit-plan>
+                <option value="full">Pay deposit upfront</option>
+                <option value="split">Pay deposit in 2 instalments (by approval)</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="form-check-modern">
+            <input type="checkbox" class="form-check-input" id="cnDinnerRooms" data-cn-dinner>
+            <label class="form-check-label" for="cnDinnerRooms">Add dinner plan (Mon–Fri dinner only) — R600/month</label>
+          </div>
+
+          <div class="cn-qa">
+            <label class="form-label" for="cnQuestionRooms">Quick answers</label>
+            <select class="form-control form-control-modern" id="cnQuestionRooms" data-cn-question>
+              <option value="availability">Which rooms are available?</option>
+              <option value="movein">How much do I pay to move in?</option>
+              <option value="deposit">How does the deposit work?</option>
+              <option value="pricing">What are the prices?</option>
+              <option value="dinner">Tell me about meals</option>
+              <option value="showers">Do rooms have private showers?</option>
+              <option value="utilities">What’s included (utilities/Wi‑Fi)?</option>
+              <option value="visitors">What are the visitor rules?</option>
+            </select>
+            <div class="cn-qa-answer" data-cn-answer>Select a question to see an instant answer.</div>
+          </div>
+        </div>
+
+        <div class="cn-assistant-output" data-cn-output></div>
+      </div>
+    </div>
+
+    <h2 class="rooms-house-title">Main House – Gentlemen only</h2>
+    <p class="rooms-house-desc mb-4">Five rooms, each with own shower. Shared kitchen and lounge. <strong>R5&nbsp;500 deposit</strong> (= 1 month’s rent) and <strong>R5&nbsp;500/month</strong> rent. All rooms currently occupied.</p>
+    <div class="row g-4 mb-5">
+      <div class="col-md-6 col-lg-4">
+        <div class="room-card-modern">
+          <div class="room-card-image">
+            <img src="https://source.unsplash.com/oi1W6pT5sPI/800x520" alt="Main House room (illustration)" onerror="this.src='https://placehold.co/400x260/f1f5f9/94a3b8?text=Room'">
+            <span class="room-card-badge occupied">Occupied</span>
+            <div class="room-card-banner-cover">Currently occupied</div>
+          </div>
+          <div class="room-card-body">
+            <h3 class="room-card-name">Room 1</h3>
+            <ul class="room-card-features">
+              <li>Own shower</li>
+              <li>Shared kitchen & lounge</li>
+            </ul>
+            <p class="room-card-price">R5&nbsp;500/month · Occupied</p>
+            <span class="btn btn-outline-secondary w-100 disabled">Occupied</span>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-4">
+        <div class="room-card-modern">
+          <div class="room-card-image">
+            <img src="https://source.unsplash.com/u13qoWI32go/800x520" alt="Main House room (illustration)" onerror="this.src='https://placehold.co/400x260/f1f5f9/94a3b8?text=Room'">
+            <span class="room-card-badge occupied">Occupied</span>
+            <div class="room-card-banner-cover">Currently occupied</div>
+          </div>
+          <div class="room-card-body">
+            <h3 class="room-card-name">Room 2</h3>
+            <ul class="room-card-features">
+              <li>Own shower</li>
+              <li>Shared kitchen & lounge</li>
+            </ul>
+            <p class="room-card-price">R5&nbsp;500/month · Occupied</p>
+            <span class="btn btn-outline-secondary w-100 disabled">Occupied</span>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-4">
+        <div class="room-card-modern">
+          <div class="room-card-image">
+            <img src="https://source.unsplash.com/Xo1b48B9ZIE/800x520" alt="Main House shared kitchen (illustration)" onerror="this.src='https://placehold.co/400x260/f1f5f9/94a3b8?text=Room'">
+            <span class="room-card-badge occupied">Occupied</span>
+            <div class="room-card-banner-cover">Currently occupied</div>
+          </div>
+          <div class="room-card-body">
+            <h3 class="room-card-name">Room 3</h3>
+            <ul class="room-card-features">
+              <li>Own shower</li>
+              <li>Shared kitchen & lounge</li>
+            </ul>
+            <p class="room-card-price">R5&nbsp;500/month · Occupied</p>
+            <span class="btn btn-outline-secondary w-100 disabled">Occupied</span>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-4">
+        <div class="room-card-modern">
+          <div class="room-card-image">
+            <img src="https://source.unsplash.com/yGEohCLnrl0/800x520" alt="Main House lounge (illustration)" onerror="this.src='https://placehold.co/400x260/f1f5f9/94a3b8?text=Room'">
+            <span class="room-card-badge occupied">Occupied</span>
+            <div class="room-card-banner-cover">Currently occupied</div>
+          </div>
+          <div class="room-card-body">
+            <h3 class="room-card-name">Room 4</h3>
+            <ul class="room-card-features">
+              <li>Own shower</li>
+              <li>Shared kitchen & lounge</li>
+            </ul>
+            <p class="room-card-price">R5&nbsp;500/month · Occupied</p>
+            <span class="btn btn-outline-secondary w-100 disabled">Occupied</span>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-4">
+        <div class="room-card-modern">
+          <div class="room-card-image">
+            <img src="https://source.unsplash.com/UvVHCAz9mFY/800x520" alt="Main House room (illustration)" onerror="this.src='https://placehold.co/400x260/f1f5f9/94a3b8?text=Room'">
+            <span class="room-card-badge occupied">Occupied</span>
+            <div class="room-card-banner-cover">Currently occupied</div>
+          </div>
+          <div class="room-card-body">
+            <h3 class="room-card-name">Room 5</h3>
+            <ul class="room-card-features">
+              <li>Own shower</li>
+              <li>Shared kitchen & lounge</li>
+            </ul>
+            <p class="room-card-price">R5&nbsp;500/month · Occupied</p>
+            <span class="btn btn-outline-secondary w-100 disabled">Occupied</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="mb-5">
+      <h3 class="rooms-house-title">Inside the Main House (Gentlemen)</h3>
+      <p class="rooms-house-desc mb-4">Illustration photos to show the style of shared spaces (kitchen + lounge) and room setup.</p>
+      <div class="row g-3 g-lg-4">
+        <div class="col-md-6 col-lg-4">
+          <div class="gallery-item"><img src="https://source.unsplash.com/Xo1b48B9ZIE/900x675" alt="Main House kitchen (illustration)" loading="lazy"></div>
+        </div>
+        <div class="col-md-6 col-lg-4">
+          <div class="gallery-item"><img src="https://source.unsplash.com/yGEohCLnrl0/900x675" alt="Main House lounge (illustration)" loading="lazy"></div>
+        </div>
+        <div class="col-md-6 col-lg-4">
+          <div class="gallery-item"><img src="https://source.unsplash.com/oi1W6pT5sPI/900x675" alt="Main House room (illustration)" loading="lazy"></div>
+        </div>
+      </div>
+      <p class="text-muted small mt-3 mb-0">Photos are for illustration (layout/style example). For a viewing, use the Contact page to request a visit.</p>
+    </div>
+
+    <h2 class="rooms-house-title">Flat – Ladies only</h2>
+    <p class="rooms-house-desc mb-4">Individual rooms with own showers, shared kitchen and lounge. <strong>R5&nbsp;000 deposit</strong> (= 1 month’s rent) and <strong>R5&nbsp;000/month</strong> rent. One room available.</p>
+    <div class="row g-4">
+      <div class="col-md-6 col-lg-4">
+        <div class="room-card-modern">
+          <div class="room-card-image">
+            <img src="https://source.unsplash.com/F9BocLzjkKE/800x520" alt="Flat room (illustration)" onerror="this.src='https://placehold.co/400x260/f1f5f9/94a3b8?text=Room'">
+            <span class="room-card-badge occupied">Occupied</span>
+            <div class="room-card-banner-cover">Currently occupied</div>
+          </div>
+          <div class="room-card-body">
+            <h3 class="room-card-name">Flat Room 1</h3>
+            <ul class="room-card-features">
+              <li>Own shower</li>
+              <li>Shared kitchen & lounge</li>
+            </ul>
+            <p class="room-card-price">R5&nbsp;000/month · Occupied</p>
+            <span class="btn btn-outline-secondary w-100 disabled">Occupied</span>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-4">
+        <div class="room-card-modern">
+          <div class="room-card-image">
+            <img src="https://source.unsplash.com/1M9iX5E97rw/800x520" alt="Flat shared kitchen (illustration)" onerror="this.src='https://placehold.co/400x260/f1f5f9/94a3b8?text=Room'">
+            <span class="room-card-badge available">Available</span>
+          </div>
+          <div class="room-card-body">
+            <h3 class="room-card-name">Flat Room 2</h3>
+            <ul class="room-card-features">
+              <li>Own shower</li>
+              <li>Shared kitchen & lounge</li>
+            </ul>
+            <p class="room-card-price">R5&nbsp;000 deposit · R5&nbsp;000/month</p>
+            <a href="apply.html?room=flat" class="btn btn-primary w-100">Apply for this room</a>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-4">
+        <div class="room-card-modern">
+          <div class="room-card-image">
+            <img src="https://source.unsplash.com/4r9OKorlcTk/800x520" alt="Flat lounge (illustration)" onerror="this.src='https://placehold.co/400x260/f1f5f9/94a3b8?text=Room'">
+            <span class="room-card-badge occupied">Occupied</span>
+            <div class="room-card-banner-cover">Currently occupied</div>
+          </div>
+          <div class="room-card-body">
+            <h3 class="room-card-name">Flat Room 3</h3>
+            <ul class="room-card-features">
+              <li>Own shower</li>
+              <li>Shared kitchen & lounge</li>
+            </ul>
+            <p class="room-card-price">R5&nbsp;000/month · Occupied</p>
+            <span class="btn btn-outline-secondary w-100 disabled">Occupied</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="mt-5">
+      <h3 class="rooms-house-title">Inside the Flat (Ladies)</h3>
+      <p class="rooms-house-desc mb-4">Illustration photos to show the style of the flat’s shared spaces and rooms.</p>
+      <div class="row g-3 g-lg-4">
+        <div class="col-md-6 col-lg-4">
+          <div class="gallery-item"><img src="https://source.unsplash.com/1M9iX5E97rw/900x675" alt="Flat kitchen (illustration)" loading="lazy"></div>
+        </div>
+        <div class="col-md-6 col-lg-4">
+          <div class="gallery-item"><img src="https://source.unsplash.com/4r9OKorlcTk/900x675" alt="Flat lounge (illustration)" loading="lazy"></div>
+        </div>
+        <div class="col-md-6 col-lg-4">
+          <div class="gallery-item"><img src="https://source.unsplash.com/F9BocLzjkKE/900x675" alt="Flat room (illustration)" loading="lazy"></div>
+        </div>
+      </div>
+      <p class="text-muted small mt-3 mb-0">Photos are for illustration (layout/style example). For a viewing, use the Contact page to request a visit.</p>
+    </div>
+  </div>
+</section>
+
+<section class="meals-strip py-5">
+  <div class="container">
+    <div class="row align-items-center justify-content-between">
+      <div class="col-lg-8 mb-4 mb-lg-0">
+        <h2 class="meals-strip-title mb-2">Optional dinner plan</h2>
+        <p class="meals-strip-text mb-0">Dinner Monday to Friday for <strong>R600 per month</strong>. Add this when you apply if you’re interested.</p>
+      </div>
+      <div class="col-lg-3 text-lg-end">
+        <span class="meals-badge">R600/month · Dinner only</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="container py-5">
+    <div class="row">
+      <div class="col-lg-4 mb-4 mb-lg-0">
+        <a class="footer-brand" href="index.html">CampusNest</a>
+        <p class="footer-tagline mt-2">Residence in Mowbray, Cape Town. Affordable, secure, and built for success.</p>
+      </div>
+      <div class="col-6 col-md col-lg-2 mb-4 mb-lg-0">
+        <h4 class="footer-heading">Explore</h4>
+        <ul class="footer-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="rooms.html">Rooms</a></li>
+        </ul>
+      </div>
+      <div class="col-6 col-md col-lg-2 mb-4 mb-lg-0">
+        <h4 class="footer-heading">Apply & contact</h4>
+        <ul class="footer-links">
+          <li><a href="apply.html">Apply</a></li>
+          <li><a href="rules.html">House Rules</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+    <hr class="footer-divider my-4">
+    <div class="row align-items-center">
+      <div class="col-md-6">
+        <p class="footer-copy mb-0">&copy; <span id="year"></span> CampusNest. All rights reserved.</p>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<script src="assistant.js"></script>
+<script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>

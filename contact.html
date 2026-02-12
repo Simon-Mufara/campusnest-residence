@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact | CampusNest Student Residence</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<nav class="navbar navbar-expand-lg navbar-modern">
+  <div class="container">
+    <a class="navbar-brand" href="index.html">CampusNest</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+        <li class="nav-item"><a class="nav-link" href="rooms.html">Rooms</a></li>
+        <li class="nav-item"><a class="nav-link" href="apply.html">Apply</a></li>
+        <li class="nav-item"><a class="nav-link" href="rules.html">House Rules</a></li>
+        <li class="nav-item"><a class="nav-link nav-link-cta active" href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<section class="page-hero">
+  <div class="container">
+    <h1 class="page-hero-title">Contact us</h1>
+    <p class="page-hero-subtitle">Get in touch about availability, rates, or the dinner plan.</p>
+  </div>
+</section>
+
+<section class="contact-section py-5 py-lg-6">
+  <div class="container">
+    <div class="row g-5">
+      <div class="col-lg-4">
+        <div class="contact-info-card">
+          <h3 class="contact-info-title">Address</h3>
+          <p class="contact-info-text mb-0">
+            23 Durban Road<br>
+            Mowbray<br>
+            Cape Town, 7700<br>
+            South Africa
+          </p>
+        </div>
+        <a class="map-pin map-pin-inline mt-3" href="https://www.google.com/maps/search/?api=1&query=23%20Durban%20Road%2C%20Mowbray%2C%20Cape%20Town%2C%207700" target="_blank" rel="noopener" aria-label="Open 23 Durban Road on Google Maps">
+          <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 13-8 13s-8-7-8-13a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+          <span>Open in Google Maps</span>
+        </a>
+        <div class="map-embed mt-3">
+          <iframe
+            title="CampusNest location map"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            src="https://www.google.com/maps?q=23+Durban+Road,+Mowbray,+Cape+Town,+7700&output=embed">
+          </iframe>
+        </div>
+        <p class="mt-3 text-muted small">Use the form to send a message. We’ll get back to you as soon as we can.</p>
+      </div>
+      <div class="col-lg-8">
+        <div class="contact-form-card">
+          <h2 class="contact-form-title">Send a message</h2>
+          <form id="contactForm" class="contact-form">
+            <div class="row g-3">
+              <div class="col-md-6">
+                <label for="contactName" class="form-label">Name *</label>
+                <input type="text" class="form-control form-control-modern" id="contactName" required>
+              </div>
+              <div class="col-md-6">
+                <label for="contactEmail" class="form-label">Email *</label>
+                <input type="email" class="form-control form-control-modern" id="contactEmail" required>
+              </div>
+              <div class="col-12">
+                <label for="contactSubject" class="form-label">Subject</label>
+                <select class="form-control form-control-modern" id="contactSubject">
+                  <option value="availability">Room availability</option>
+                  <option value="rates">Rates and deposit</option>
+                  <option value="meals">Dinner plan (R600/month)</option>
+                  <option value="other">Other</option>
+                </select>
+              </div>
+              <div class="col-12">
+                <label for="contactMessage" class="form-label">Message *</label>
+                <textarea class="form-control form-control-modern" id="contactMessage" rows="5" required placeholder="Your message..."></textarea>
+              </div>
+              <div class="col-12">
+                <button type="submit" class="btn btn-primary btn-lg px-4">Send message</button>
+              </div>
+            </div>
+          </form>
+          <div class="contact-form-success d-none" id="contactSuccess">
+            <p class="mb-0 text-success fw-medium">Thanks for your message. We’ll be in touch soon.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="container py-5">
+    <div class="row">
+      <div class="col-lg-4 mb-4 mb-lg-0">
+        <a class="footer-brand" href="index.html">CampusNest</a>
+        <p class="footer-tagline mt-2">Residence in Mowbray, Cape Town. Affordable, secure, and built for success.</p>
+      </div>
+      <div class="col-6 col-md col-lg-2 mb-4 mb-lg-0">
+        <h4 class="footer-heading">Explore</h4>
+        <ul class="footer-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="rooms.html">Rooms</a></li>
+        </ul>
+      </div>
+      <div class="col-6 col-md col-lg-2 mb-4 mb-lg-0">
+        <h4 class="footer-heading">Apply & contact</h4>
+        <ul class="footer-links">
+          <li><a href="apply.html">Apply</a></li>
+          <li><a href="rules.html">House Rules</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+    <hr class="footer-divider my-4">
+    <div class="row align-items-center">
+      <div class="col-md-6">
+        <p class="footer-copy mb-0">&copy; <span id="year"></span> CampusNest. All rights reserved.</p>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<script>
+  document.getElementById('year').textContent = new Date().getFullYear();
+  document.getElementById('contactForm').addEventListener('submit', function(e) {
+    e.preventDefault();
+    document.getElementById('contactForm').classList.add('d-none');
+    document.getElementById('contactSuccess').classList.remove('d-none');
+  });
+</script>
+</body>
+</html>

@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Apply | CampusNest Student Residence</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<nav class="navbar navbar-expand-lg navbar-modern">
+  <div class="container">
+    <a class="navbar-brand" href="index.html">CampusNest</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+        <li class="nav-item"><a class="nav-link" href="rooms.html">Rooms</a></li>
+        <li class="nav-item"><a class="nav-link active" href="apply.html">Apply</a></li>
+        <li class="nav-item"><a class="nav-link" href="rules.html">House Rules</a></li>
+        <li class="nav-item"><a class="nav-link nav-link-cta" href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<section class="page-hero page-hero-sm">
+  <div class="container">
+    <h1 class="page-hero-title">Apply for a room</h1>
+    <p class="page-hero-subtitle">Currently accepting applications for the available room in the Flat (ladies). Fill in your details and we’ll get back to you.</p>
+  </div>
+</section>
+
+<section class="apply-section py-5 py-lg-6">
+  <div class="container">
+    <div class="row justify-content-center">
+      <div class="col-lg-9">
+        <div class="apply-card">
+          <div class="apply-card-header">
+            <h2 class="apply-card-title">Room application</h2>
+            <p class="apply-card-desc">All fields marked * are required. By submitting you agree to our <a href="rules.html">house rules</a>. Flat: R5&nbsp;000 deposit + R5&nbsp;000/month rent.</p>
+          </div>
+
+          <form id="applicationForm" class="apply-form">
+            <div class="apply-form-block">
+              <h3 class="apply-form-block-title">Personal details</h3>
+              <div class="row g-3">
+                <div class="col-12">
+                  <label for="fullName" class="form-label">Full name *</label>
+                  <input type="text" class="form-control form-control-modern" id="fullName" required>
+                </div>
+                <div class="col-md-6">
+                  <label for="email" class="form-label">Email *</label>
+                  <input type="email" class="form-control form-control-modern" id="email" required>
+                </div>
+                <div class="col-md-6">
+                  <label for="phone" class="form-label">Phone *</label>
+                  <input type="tel" class="form-control form-control-modern" id="phone" required>
+                </div>
+                <div class="col-md-6">
+                  <label for="idNumber" class="form-label">ID or passport number *</label>
+                  <input type="text" class="form-control form-control-modern" id="idNumber" required>
+                </div>
+                <div class="col-md-6">
+                  <label for="gender" class="form-label">Gender *</label>
+                  <select class="form-control form-control-modern" id="gender" required>
+                    <option value="">Select</option>
+                    <option value="female">Female</option>
+                    <option value="male">Male</option>
+                  </select>
+                </div>
+                <div class="col-12">
+                  <label for="address" class="form-label">Current address</label>
+                  <input type="text" class="form-control form-control-modern" id="address" placeholder="Street, city, postal code">
+                </div>
+              </div>
+            </div>
+
+            <div class="apply-form-block">
+              <h3 class="apply-form-block-title">Status & accommodation</h3>
+              <div class="row g-3">
+                <div class="col-md-6">
+                  <label for="occupation" class="form-label">Student or working professional? *</label>
+                  <select class="form-control form-control-modern" id="occupation" required>
+                    <option value="">Select</option>
+                    <option value="student">Post-graduate / student</option>
+                    <option value="working">Working professional</option>
+                  </select>
+                </div>
+                <div class="col-md-6">
+                  <label for="institution" class="form-label">Institution or company name</label>
+                  <input type="text" class="form-control form-control-modern" id="institution" placeholder="University or employer">
+                </div>
+                <div class="col-12">
+                  <label for="preferredRoom" class="form-label">Applying for *</label>
+                  <select class="form-control form-control-modern" id="preferredRoom" required>
+                    <option value="">Select</option>
+                    <option value="flat">Flat – Ladies only (R5&nbsp;000 deposit, R5&nbsp;000/month) – 1 room available</option>
+                  </select>
+                </div>
+                <div class="col-md-6">
+                  <label for="moveInDate" class="form-label">Preferred move-in date</label>
+                  <input type="date" class="form-control form-control-modern" id="moveInDate">
+                </div>
+                <div class="col-12">
+                  <div class="form-check-modern">
+                    <input type="checkbox" class="form-check-input" id="dinnerPlan" name="dinnerPlan">
+                    <label class="form-check-label" for="dinnerPlan">
+                      I’m interested in the <strong>optional dinner plan</strong> (Monday–Friday dinner, R600/month)
+                    </label>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="apply-form-block">
+              <h3 class="apply-form-block-title">Bursary & payment</h3>
+              <div class="row g-3">
+                <div class="col-12">
+                  <label for="bursary" class="form-label">Bursary or funding (if applicable)</label>
+                  <input type="text" class="form-control form-control-modern" id="bursary" placeholder="e.g. NSFAS, company bursary, none">
+                </div>
+                <div class="col-12">
+                  <label for="paymentMethod" class="form-label">Preferred payment method *</label>
+                  <select class="form-control form-control-modern" id="paymentMethod" required>
+                    <option value="">Select</option>
+                    <option value="eft">EFT / Bank transfer</option>
+                    <option value="debit">Debit order</option>
+                    <option value="cash">Cash (in person)</option>
+                    <option value="other">Other</option>
+                  </select>
+                </div>
+                <div class="col-12">
+                  <label for="paymentNotes" class="form-label">Payment notes (e.g. who pays – self, parent, bursary)</label>
+                  <input type="text" class="form-control form-control-modern" id="paymentNotes" placeholder="Optional">
+                </div>
+              </div>
+            </div>
+
+            <div class="apply-form-block">
+              <h3 class="apply-form-block-title">Additional information</h3>
+              <div class="mb-3">
+                <label for="comments" class="form-label">Comments or questions</label>
+                <textarea class="form-control form-control-modern" id="comments" rows="4" placeholder="Any special requests or questions?"></textarea>
+              </div>
+              <div class="form-check-modern mb-4">
+                <input type="checkbox" class="form-check-input" id="termsAgree" required>
+                <label class="form-check-label" for="termsAgree">
+                  I have read and agree to the <a href="rules.html" target="_blank">house rules</a> and understand they form part of the lease. I understand the deposit and monthly rent amounts in Rands (R).
+                </label>
+              </div>
+              <button type="submit" class="btn btn-primary btn-lg px-4">Submit application</button>
+            </div>
+          </form>
+
+          <div class="apply-success d-none" id="applySuccess">
+            <div class="apply-success-icon">✓</div>
+            <h3 class="apply-success-title">Application submitted</h3>
+            <p class="apply-success-text">Thank you. We’ll review your application and contact you about availability and next steps.</p>
+            <a href="index.html" class="btn btn-primary">Back to home</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="container py-5">
+    <div class="row">
+      <div class="col-lg-4 mb-4 mb-lg-0">
+        <a class="footer-brand" href="index.html">CampusNest</a>
+        <p class="footer-tagline mt-2">Residence in Mowbray, Cape Town. Affordable, secure, and built for success.</p>
+      </div>
+      <div class="col-6 col-md col-lg-2 mb-4 mb-lg-0">
+        <h4 class="footer-heading">Explore</h4>
+        <ul class="footer-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="rooms.html">Rooms</a></li>
+        </ul>
+      </div>
+      <div class="col-6 col-md col-lg-2 mb-4 mb-lg-0">
+        <h4 class="footer-heading">Apply & contact</h4>
+        <ul class="footer-links">
+          <li><a href="apply.html">Apply</a></li>
+          <li><a href="rules.html">House Rules</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+    <hr class="footer-divider my-4">
+    <div class="row align-items-center">
+      <div class="col-md-6">
+        <p class="footer-copy mb-0">&copy; <span id="year"></span> CampusNest. All rights reserved.</p>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<script>
+  document.getElementById('year').textContent = new Date().getFullYear();
+  document.getElementById('applicationForm').addEventListener('submit', function(e) {
+    e.preventDefault();
+    document.getElementById('applicationForm').classList.add('d-none');
+    document.getElementById('applySuccess').classList.remove('d-none');
+  });
+</script>
+</body>
+</html>
